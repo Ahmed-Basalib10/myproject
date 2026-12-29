@@ -91,7 +91,7 @@
     "history": [
       {
         "date": "2026-12-29",
-        "ounceSar": 155.595,
+        "ounceSar": 155.59875,
         "grams": {
           "800": 4.00156229479786,
           "925": 4.627296199889782,
@@ -141,10 +141,10 @@
       }
     ],
     "current": {
-      "ounceUsd": 41.492,
-      "ounceSar": 155.595,
-      "ounceSellSar": 155.12625,
-      "ounceBuySar": 156.06375,
+      "ounceUsd": 41.493,
+      "ounceSar": 155.59875,
+      "ounceSellSar": 155.13,
+      "ounceBuySar": 156.0675,
       "grams": {
         "750": {
           "usd": 1.0004868207729953,
@@ -177,6 +177,6 @@
       }
     }
   },
-  "lastUpdatedIso": "2026-12-29T19:15:22.987+03:00",
+  "lastUpdatedIso": "2026-12-29T19:30:26.793+03:00",
   "usdSarRate": 3.75
 }
